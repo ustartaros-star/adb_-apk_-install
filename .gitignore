@@ -1,0 +1,10 @@
+# build output
+build/
+*.idsig
+*.apk
+*.apk.1
+
+# local
+*.log
+.idea/
+.gradle/
